@@ -1,6 +1,6 @@
 cask "outrein" do
-  version "0.8.0"
-  sha256 "31fe3841c666232fd4810c9e700447c8e102e91a0d765407877d8c626365639f"
+  version "0.8.1"
+  sha256 "3e2ed8a8fa71baa5c3dc573d104b86a6c6f0028304000328ea6f055a2548a010"
 
   url "https://github.com/mrlynn/outrein/releases/download/v#{version}/Outrein.dmg"
   name "Outrein"
